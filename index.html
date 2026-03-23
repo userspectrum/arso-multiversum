@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARSO Multiversum | System Operacyjny Rzeczywistości</title>
+    <style>
+        :root { --main-green: #00ff41; --bg-dark: #0a0a0a; --card-bg: #161616; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg-dark); color: #e0e0e0; font-family: 'Segoe UI', sans-serif; line-height: 1.6; overflow-x: hidden; }
+        
+        header { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; border-bottom: 2px solid var(--main-green); background: radial-gradient(circle, #1a1a1a 0%, #0a0a0a 100%); }
+        h1 { font-size: clamp(2rem, 8vw, 4rem); color: var(--main-green); text-transform: uppercase; letter-spacing: 5px; margin-bottom: 10px; }
+        .tagline { font-size: clamp(1rem, 4vw, 1.4rem); color: #888; margin-bottom: 30px; max-width: 700px; }
+
+        section { padding: 60px 10%; border-bottom: 1px solid #222; }
+        h2 { color: var(--main-green); margin-bottom: 30px; text-transform: uppercase; font-size: 1.8rem; }
+
+        .manifesto { font-style: italic; border-left: 4px solid var(--main-green); padding: 20px; font-size: clamp(1rem, 3vw, 1.2rem); background: #111; border-radius: 0 10px 10px 0; }
+
+        .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px; }
+        .video-card { background: var(--card-bg); border-radius: 8px; border: 1px solid #333; transition: 0.3s; }
+        .video-card:hover { border-color: var(--main-green); }
+        .video-placeholder { height: 180px; background: #222; display: flex; align-items: center; justify-content: center; color: #555; font-weight: bold; }
+        .video-card p { padding: 15px; font-size: 0.9rem; color: #bbb; }
+
+        .tech-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .tech-item { background: #111; padding: 20px; border-radius: 5px; border-left: 2px solid #333; }
+        .tech-item strong { color: var(--main-green); display: block; margin-bottom: 5px; font-size: 1.1rem; }
+
+        .download-zone { text-align: center; padding: 80px 20px; background: linear-gradient(to bottom, #0a0a0a, #001a04); }
+        .btn { display: inline-block; padding: 18px 35px; background: var(--main-green); color: black; text-decoration: none; font-weight: bold; font-size: 1.2rem; border-radius: 50px; transition: 0.3s; box-shadow: 0 0 20px rgba(0,255,65,0.2); }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 5px 30px rgba(0,255,65,0.4); }
+
+        footer { padding: 30px; text-align: center; color: #444; font-size: 0.8rem; border-top: 1px solid #222; }
+
+        /* Poprawka dla bardzo małych ekranów */
+        @media (max-width: 480px) {
+            section { padding: 40px 5%; }
+            h2 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ARSO MULTIVERSUM</h1>
+    <p class="tagline">System Operacyjny Rzeczywistości. Wyjdź poza krawędź płaskiego ekranu.</p>
+    <a href="#pobierz" class="btn">POBIERZ KERNEL V1.0</a>
+</header>
+
+<section id="manifest">
+    <h2>Manifest: Beyond the Cubicle</h2>
+    <div class="manifesto">
+        <p>„Nie buduję kolejnego okna na świat. Buduję sposób, by z tego okna w końcu wyjść, by przyszłość stała się jeszcze bardziej dostępna i rzeczywista.”</p>
+    </div>
+</section>
+
+<section id="tech">
+    <h2>Architektura Kernela</h2>
+    <div class="tech-list">
+        <div class="tech-item"><strong>Focus Buffer</strong>0.5s bufor intencji. Koniec z chaosem w AR.</div>
+        <div class="tech-item"><strong>Leash System</strong>Dynamiczna smycz stabilizująca obiekty w przestrzeni.</div>
+        <div class="tech-item"><strong>Haptic Punch</strong>Czucie masy wirtualnych obiektów przez sensory IMU.</div>
+        <div class="tech-item"><strong>Independent OS Layer</strong>Pełna mobilność bez uwięzi biurowej.</div>
+    </div>
+</section>
+
+<div class="download-zone" id="pobierz">
+    <h2 style="color: white; margin-bottom: 10px;">Gotowy na test?</h2>
+    <p style="color: #888; margin-bottom: 30px;">Pobierz prototyp APK i sprawdź mechanikę Focus & Anchor.</p>
+    <a href="pliki/kernel_v1.apk" class="btn">POBIERZ .APK (DEMO)</a>
+</div>
+
+<footer>
+    &copy; 2026 ARSO Multiversum - Niezależna Inżynieria Przestrzenna.
+</footer>
+
+</body>
+</html>
